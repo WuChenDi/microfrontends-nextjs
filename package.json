@@ -1,0 +1,30 @@
+{
+  "name": "@cdlab996/microfrontends-nextjs",
+  "version": "0.0.0",
+  "packageManager": "pnpm@10.15.0",
+  "description": "microfrontends Next.js example",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WuChenDi/microfrontends-nextjs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WuChenDi/microfrontends-nextjs/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "turbo build",
+    "checks": "turbo run build lint typecheck",
+    "clean": "bash ./scripts/clean.sh",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "start": "turbo start",
+    "typecheck": "turbo typecheck"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.8",
+    "typescript": "^5"
+  }
+}

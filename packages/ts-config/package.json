@@ -1,0 +1,11 @@
+{
+  "name": "@cdlab996/microfrontends-ts-config",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "typescript": "^5"
+  },
+  "publishConfig": {
+    "access": "restricted"
+  }
+}
