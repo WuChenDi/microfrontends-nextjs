@@ -1,13 +1,15 @@
 {
   "$schema": "https://openapi.vercel.sh/microfrontends.json",
   "applications": {
-    "@cdlab996/microfrontends-marketing": {
+    "microfrontends-nextjs-marketing": {
+      "packageName": "@cdlab996/microfrontends-marketing",
       "development": {
         "local": 3000,
         "fallback": "microfes.vercel.app"
       }
     },
-    "@cdlab996/microfrontends-docs": {
+    "microfrontends-nextjs-docs": {
+      "packageName": "@cdlab996/microfrontends-docs",
       "development": {
         "local": 3001
       },
